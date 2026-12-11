@@ -3,7 +3,7 @@ module github.com/feifangit/file-encryption
 go 1.26.0
 
 require (
-	filippo.io/age v1.3.2
+	filippo.io/age v1.4.0
 	golang.org/x/term v0.46.0
 )
 
